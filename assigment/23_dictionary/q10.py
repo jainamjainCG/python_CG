@@ -1,0 +1,1 @@
+fruit = {"apple", "pear", "apple", "mango", "pear" ,"apple"}
